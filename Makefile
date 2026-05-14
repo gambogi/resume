@@ -2,7 +2,7 @@
 TEXFILES=resume.tex
 
 # Binaries
-PDFLATEX=pdflatex
+PDFLATEX=xelatex
 
 # Generated files
 PDFFILES=$(TEXFILES:.tex=.pdf)
